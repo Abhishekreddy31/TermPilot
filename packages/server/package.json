@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@termpilot/shared": "workspace:*",
-    "node-pty": "1.2.0-beta.18",
+    "node-pty": "1.2.0-beta.19",
     "ws": "^8.22.0"
   },
   "devDependencies": {
